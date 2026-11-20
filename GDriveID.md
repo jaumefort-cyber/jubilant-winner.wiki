@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Application:** Rclone Google Drive Tool ("the Application", "we", "us")
+**Application:** Rclone Google Drive Personal Use ("the Application", "we", "us")
 **Developer / Operator:** [YOUR NAME OR COMPANY]
 **Contact:** [YOUR EMAIL]
 **Last updated:** November 20, 2026
