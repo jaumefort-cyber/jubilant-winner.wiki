@@ -1,0 +1,1 @@
+GDriveID aims to publish Goodle Drive Api to mount personal google drive via rclone.
